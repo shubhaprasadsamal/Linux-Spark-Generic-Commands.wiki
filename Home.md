@@ -5,3 +5,7 @@ Welcome to the Linux-Spark-Generic-Commands wiki!
 quit = [shift]+:q!
 
 Save = [shift]+ZZ
+
+From MACBook:
+
+Save = [ESC],[shift]+ZZ
